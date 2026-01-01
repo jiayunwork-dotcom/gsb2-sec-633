@@ -1,0 +1,16 @@
+{
+  "name": "exhibit-walk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "gatsby build",
+    "rounds": "node scripts/rounds.js",
+    "visited": "node scripts/visited.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "gatsby": "5.16.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
